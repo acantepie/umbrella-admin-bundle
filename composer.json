@@ -20,7 +20,7 @@
         "ext-ctype": "*",
         "ext-iconv": "*",
         "ext-json": "*",
-        "doctrine/dbal": "^3.9.4",
+        "doctrine/dbal": "^3.9.4|^4.0",
         "doctrine/doctrine-bundle": "^2.13.2",
         "doctrine/orm": "^3.3.2",
         "knplabs/knp-time-bundle": "^2.4",
