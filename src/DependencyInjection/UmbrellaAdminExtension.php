@@ -7,6 +7,7 @@ use Symfony\Component\Config\Loader\LoaderInterface;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 use Symfony\Component\DependencyInjection\Extension\Extension;
 use Symfony\Component\DependencyInjection\Loader;
+use Umbrella\AdminBundle\Lib\DataTable\Action\ActionType;
 use Umbrella\AdminBundle\Lib\DataTable\Adapter\AdapterType;
 use Umbrella\AdminBundle\Lib\DataTable\Column\ColumnType;
 use Umbrella\AdminBundle\Lib\DataTable\DataTableConfiguration;
@@ -58,6 +59,7 @@ class UmbrellaAdminExtension extends Extension
         $container->registerForAutoconfiguration(DataTableType::class)->addTag(DataTableRegistry::TAG_TYPE);
         $container->registerForAutoconfiguration(ColumnType::class)->addTag(DataTableRegistry::TAG_COLUMN_TYPE);
         $container->registerForAutoconfiguration(AdapterType::class)->addTag(DataTableRegistry::TAG_ADAPTER_TYPE);
+        $container->registerForAutoconfiguration(ActionType::class)->addTag(DataTableRegistry::TAG_ACTION_TYPE);
 
         $container->registerForAutoconfiguration(MenuType::class)->addTag(MenuRegistry::TAG_TYPE);
         $container->registerForAutoconfiguration(MenuVisitor::class)->addTag(MenuRegistry::TAG_VISITOR);
