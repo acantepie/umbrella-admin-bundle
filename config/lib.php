@@ -2,8 +2,6 @@
 
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
-use Doctrine\ORM\Events;
-use Umbrella\AdminBundle\Command\IndexEntityCommand;
 use Umbrella\AdminBundle\Lib\DataTable\ActionRenderer;
 use Umbrella\AdminBundle\Lib\DataTable\DataTableFactory;
 use Umbrella\AdminBundle\Lib\DataTable\DataTableRegistry;
